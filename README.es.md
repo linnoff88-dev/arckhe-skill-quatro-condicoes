@@ -1,6 +1,6 @@
 # Prueba de la Skill (skill en 4 condiciones)
 
-[![Skill en 4 condiciones](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/es/)
+[![Skill en 4 condiciones](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,7 +17,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 Abre Claude Code (o Codex) en tu carpeta de trabajo y pega esta solicitud. La IA lee el kit, te muestra el plan y solo lo ejecuta cuando le digas que sí.
 
 ```text
-Lee el kit "Prueba de la Skill" en https://github.com/linnoff88-dev/skill-quatro-condicoes (el README explica todo, incluida la instalación).
+Lee el kit "Prueba de la Skill" en https://github.com/linnoff88-dev/arckhe-skill-quatro-condicoes (el README explica todo, incluida la instalación).
 Después revisa mis skills y mi CLAUDE.md y respóndeme en español sencillo:
 1. ¿Qué skill uso más y qué tarea real sirve para probarla?
 2. ¿Qué criterios debe usar el juez para decidir si la respuesta quedó bien?
@@ -32,7 +32,7 @@ No ejecutes nada todavía. Muéstrame el plan y espera a que te diga que sí. De
 ### Empieza con tres comandos
 
 ```bash
-git clone https://github.com/linnoff88-dev/skill-quatro-condicoes ~/skill-quatro-condicoes
+git clone https://github.com/linnoff88-dev/arckhe-skill-quatro-condicoes ~/skill-quatro-condicoes
 cd ~/skill-quatro-condicoes
 python3 quatro.py --tarefa minha-tarefa.md --skill ~/.claude/skills/minha-skill/SKILL.md \
   --claudemd ~/.claude/CLAUDE.md --rep 3 --saida ~/quatro-$(date +%F)

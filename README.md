@@ -1,12 +1,6 @@
 # Prova da Skill (skill em 4 condições)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong> — O Futuro da Inteligência Artificial é Agora</p>
-</div>
-
-
-[![Skill em 4 condições](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/index.html)
+[![Skill em 4 condições](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -23,7 +17,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 Abra o Claude Code (ou o Codex) na sua pasta de trabalho e cole este pedido. A IA lê o kit, mostra o plano e só roda depois do seu sim.
 
 ```text
-Leia o kit "Prova da Skill" em https://github.com/linnoff88-dev/skill-quatro-condicoes (o README explica tudo, inclusive a instalação).
+Leia o kit "Prova da Skill" em https://github.com/linnoff88-dev/arckhe-skill-quatro-condicoes (o README explica tudo, inclusive a instalação).
 Depois olhe as minhas skills e o meu CLAUDE.md e me responda em português simples:
 1. Qual skill eu mais uso e qual tarefa real serve para testá-la?
 2. Que critérios o juiz deve usar para dizer se a resposta ficou boa?
@@ -38,7 +32,7 @@ Não rode nada ainda. Mostre o plano e espere eu dizer sim. Depois de rodar, me 
 ### Comece em três comandos
 
 ```bash
-git clone https://github.com/linnoff88-dev/skill-quatro-condicoes ~/skill-quatro-condicoes
+git clone https://github.com/linnoff88-dev/arckhe-skill-quatro-condicoes ~/skill-quatro-condicoes
 cd ~/skill-quatro-condicoes
 python3 quatro.py --tarefa minha-tarefa.md --skill ~/.claude/skills/minha-skill/SKILL.md \
   --claudemd ~/.claude/CLAUDE.md --rep 3 --saida ~/quatro-$(date +%F)
@@ -101,10 +95,3 @@ Python 3.8+, Claude Code logado na assinatura (`claude`) e, para o juiz padrão,
 ## Licença
 
 MIT.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong> — O Futuro da Inteligência Artificial é Agora</p>
-</div>

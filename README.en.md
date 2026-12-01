@@ -1,6 +1,6 @@
 # Skill Proof (skill in 4 conditions)
 
-[![Skill Under Four Conditions](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/en/)
+[![Skill Under Four Conditions](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,7 +17,7 @@ Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/a
 Open Claude Code (or Codex) in your working folder and paste this request. The AI reads the kit, shows you the plan, and runs it only after you say yes.
 
 ```text
-Read the "Skill Proof" kit at https://github.com/linnoff88-dev/skill-quatro-condicoes (the README explains everything, including installation).
+Read the "Skill Proof" kit at https://github.com/linnoff88-dev/arckhe-skill-quatro-condicoes (the README explains everything, including installation).
 Then look at my skills and CLAUDE.md and answer me in plain English:
 1. Which skill do I use most, and what real task could test it?
 2. What criteria should the judge use to decide whether the response is good?
@@ -32,7 +32,7 @@ Don’t run anything yet. Show me the plan and wait for me to say yes. After run
 ### Start with three commands
 
 ```bash
-git clone https://github.com/linnoff88-dev/skill-quatro-condicoes ~/skill-quatro-condicoes
+git clone https://github.com/linnoff88-dev/arckhe-skill-quatro-condicoes ~/skill-quatro-condicoes
 cd ~/skill-quatro-condicoes
 python3 quatro.py --tarefa minha-tarefa.md --skill ~/.claude/skills/minha-skill/SKILL.md \
   --claudemd ~/.claude/CLAUDE.md --rep 3 --saida ~/quatro-$(date +%F)

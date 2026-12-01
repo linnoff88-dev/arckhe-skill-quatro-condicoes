@@ -14,7 +14,7 @@ A recusa também muda de uma conversa para outra. Na mesma semana, o mesmo pedid
    - se recusa até em **nada** (sem CLAUDE.md e sem skill), a trava é do modelo;
    - se só recusa **com as suas instruções**, alguma regra sua está atrapalhando: ache e reescreva.
 2. **Passe o passo mecânico para código.** Se a tarefa é sempre igual (tirar um campo, trocar um texto, mover arquivos, formatar), ela não precisa de IA a cada vez. Peça à IA para escrever **uma vez** um script que faz o passo e depois rode o script. O script não tem opinião, não recusa e custa zero por execução. A IA fica com a parte que precisa de julgamento.
-3. **Use um modelo aberto, sem as travas da empresa.** Modelos de pesos abertos rodam na sua máquina e podem ser ajustados para recusar menos. O kit [Modelo do Seu Jeito](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/modelo-do-seu-jeito/guia/) mostra como fazer isso com o Heretic e como medir o antes e o depois. Bom para tarefas que o modelo fechado trava sem motivo, como texto, análise e conteúdo sensível porém legítimo.
+3. **Use um modelo aberto, sem as travas da empresa.** Modelos de pesos abertos rodam na sua máquina e podem ser ajustados para recusar menos. O kit [Modelo do Seu Jeito](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/) mostra como fazer isso com o Heretic e como medir o antes e o depois. Bom para tarefas que o modelo fechado trava sem motivo, como texto, análise e conteúdo sensível porém legítimo.
 
 ## Lembrete
 
