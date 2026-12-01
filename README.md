@@ -6,7 +6,7 @@
 </div>
 
 
-[![Skill em 4 condições](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/)
+[![Skill em 4 condições](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
