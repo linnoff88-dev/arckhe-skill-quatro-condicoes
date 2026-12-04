@@ -1,6 +1,6 @@
 # Skill Proof (skill in 4 conditions)
 
-[![Skill Under Four Conditions](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/en/)
+[![Skill Under Four Conditions](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/)](https://linnoff88-dev.github.io/arckhe-skill-quatro-condicoes/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
